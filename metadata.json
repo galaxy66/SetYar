@@ -1,0 +1,6 @@
+{
+  "name": "ست‌یار",
+  "description": "اپلیکیشن هوشمند بررسی هماهنگی رنگ لباس، امتیازدهی به استایل و پیشنهاد ترکیب‌های جدید",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

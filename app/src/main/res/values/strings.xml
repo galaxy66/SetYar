@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">ست‌یار</string>
+    <string name="app_subtitle">دستیار هوشمند هماهنگی رنگ و استایل</string>
+    <string name="tab_checker">چک استایل</string>
+    <string name="tab_ideas">ایده‌های ست</string>
+    <string name="hero_banner_desc">نمایش فلت‌لی پارچه‌ها و پالت‌های رنگی لباس</string>
+    <string name="section_my_outfit">رنگ لباس‌های امروزت</string>
+    <string name="section_context">موقعیت و فصل</string>
+    <string name="btn_check_style">بررسی استایل و امتیاز</string>
+    <string name="btn_checking">در حال تحلیل استایل…</string>
+    <string name="btn_add_piece">افزودن تکه لباس</string>
+    <string name="btn_reset_outfit">پیشنهاد تصادفی</string>
+    <string name="btn_try_palette">امتحان این ترکیب</string>
+    <string name="btn_generate_ideas">ایده جدید با هوش مصنوعی</string>
+    <string name="label_score_out_of">از ۱۰۰</string>
+    <string name="label_strengths">نقاط قوت ترکیب</string>
+    <string name="label_improvements">نکته‌های بهبود</string>
+    <string name="label_better_ideas">پیشنهادهای بهتر برای ست کردن</string>
+    <string name="label_accessory_tip">ایده اکسسوری و تکمیل استایل</string>
+    <string name="label_pick_color">انتخاب رنگ</string>
+    <string name="label_curated_colors">رنگ‌های پرکاربرد استایل</string>
+    <string name="label_custom_color">ساخت رنگ دلخواه</string>
+    <string name="label_confirm">تأیید رنگ</string>
+    <string name="label_cancel">بستن</string>
+    <string name="label_remove_piece">حذف تکه لباس</string>
+    <string name="label_live_harmony">هماهنگی لحظه‌ای</string>
+    <string name="ideas_header_title">الهام‌بخش ترکیب رنگ‌ها</string>
+    <string name="ideas_header_subtitle">پالت‌های آماده را امتحان کنید یا بر اساس رنگ دلخواه‌تان ایده بگیرید</string>
+    <string name="ideas_base_color_hint">مثلاً می‌خواهی شلوار یا مانتوت چه رنگی باشه؟</string>
+    <string name="error_retry">تلاش دوباره</string>
+</resources>
